@@ -1,0 +1,24 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+div{
+    width: 300vw;
+    height: 30vh;
+    background-color: red;
+    
+}
+
+section{
+    background-color: black;
+}
+/**
+
+Unidades de Medida
+Pixel - 
+Porcetagem - 
+vh - height
+vw - width 
+
+**/
